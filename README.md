@@ -74,4 +74,4 @@ It strengthened my practical skills in Python, SQL, Power BI and analytical comm
 
 ---
 
-*This repository serves as the central index for the four projects completed during the ApexPlanet 60-Day Data Analytics Internship.*
+*This repository serves as the central index for the four projects completed during the ApexPlanet Day Data Analytics Internship.*
